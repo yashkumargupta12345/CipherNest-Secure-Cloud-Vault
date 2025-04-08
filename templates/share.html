@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Share File</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <style>
+        body {
+            background-color: #e3f2fd; /* Light blue for a fresh look */
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            max-width: 500px;
+            width: 100%;
+            background-color: #ffffff;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        }
+        .card-header {
+            background-color: #0d6efd;
+            color: #fff;
+            text-align: center;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            padding: 20px 0;
+            font-size: 1.4rem;
+            font-weight: bold;
+        }
+        .card-body {
+            padding: 2rem;
+        }
+        .form-control {
+            border-radius: 10px;
+        }
+        .btn-primary {
+            background-color: #0d6efd;
+            border: none;
+            border-radius: 8px;
+            padding: 10px;
+            width: 100%;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+            border: none;
+            border-radius: 8px;
+            padding: 10px;
+            width: 100%;
+        }
+        .icon {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-header">
+            <i class="fas fa-share-alt icon"></i> Share File - {{ file.filename }}
+        </div>
+
+        <div class="card-body">
+            <form method="POST">
+                <div class="form-group mb-3">
+                    <label for="recipient_username" class="form-label">Recipient's Username:</label>
+                    <input type="text" class="form-control" id="recipient_username" name="recipient_username" placeholder="Enter recipient's username" required>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane icon"></i> Share File
+                </button>
+            </form>
+
+            <a href="{{ url_for('dashboard') }}" class="btn btn-secondary mt-3">
+                <i class="fas fa-arrow-left icon"></i> Back to Dashboard
+            </a>
+        </div>
+    </div>
+</body>
+</html>
