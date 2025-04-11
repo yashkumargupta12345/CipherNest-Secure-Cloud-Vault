@@ -61,6 +61,7 @@ Stored in a `.env` file:
 
 ## System Workflow
 
+![Image](https://github.com/user-attachments/assets/5f44e69e-7f2b-4e43-85f0-9820c1c8604a)
 1. **User uploads a file**.
 2. File is scanned for malware using a machine learning model.
 3. If safe, the file is encrypted using AES with a user-supplied key.
